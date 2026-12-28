@@ -1,0 +1,47 @@
+[
+  {
+    "company": "WealthQ",
+    "reported": "2026-12-18",
+    "checked": "2026-12-24",
+    "title": "Frontend/Mobile Engineer",
+    "detail": "Founding team. Confirm employment terms. The founders ask which product area you want to own.",
+    "source": "https://wealthq.ai/build-together"
+  },
+  {
+    "company": "WealthQ",
+    "reported": "2026-12-18",
+    "checked": "2026-12-24",
+    "title": "Backend Engineer",
+    "detail": "Founding team. Confirm employment terms. The founders ask which product area you want to own.",
+    "source": "https://wealthq.ai/build-together"
+  },
+  {
+    "company": "Aktoria Robotics",
+    "reported": "2026-12-15",
+    "checked": "2026-12-24",
+    "title": "Founding Engineer, Founder's Office",
+    "detail": "Full-time · Delhi · 1+ years · Python and Linux.",
+    "source": "https://www.ycombinator.com/companies/aktoria-robotics/jobs/UWrQHDY-founding-engineer-founder-s-office",
+    "locations": [
+      "Delhi"
+    ],
+    "skills": [
+      "Python",
+      "Linux"
+    ],
+    "minYears": 1
+  },
+  {
+    "company": "Aktoria Robotics",
+    "reported": "2026-12-15",
+    "checked": "2026-12-24",
+    "title": "Data Infrastructure Engineer",
+    "detail": "Full-time. Header says 3+ years, description asks for 4–8. Filter uses the description.",
+    "source": "https://www.ycombinator.com/companies/aktoria-robotics/jobs/zzhX0Kl-data-infrastructure-engineer",
+    "locations": [
+      "Noida"
+    ],
+    "minYears": 4,
+    "maxYears": 8
+  }
+]

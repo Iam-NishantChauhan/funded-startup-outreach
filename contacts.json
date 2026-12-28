@@ -1,0 +1,62 @@
+{
+  "WealthQ": {
+    "people":[{"name":"Anmol Sinha","role":"Co-founder"},{"name":"Shivam Chandak","role":"Co-founder"}],
+    "email":"anmol@wealthq.ai","kind":"Co-founder · applications","greeting":"Anmol",
+    "emailSource":"https://wealthq.ai/build-together","about":"https://wealthq.ai/about",
+    "locations":["Bengaluru"],"summary":"Personal finance software for Indian households",
+    "hook":"I saw that you’re looking for engineers to own a product area. I’d be interested in the investments module, especially keeping account data consistent when a sync fails."
+  },
+  "Oolka": {
+    "people":[{"name":"Utkrishta Kumar","role":"Founder & CEO"}],"about":"https://lsip.com/company/oolka/",
+    "locations":["Bengaluru"],"summary":"AI assistants for personal finance and credit management",
+    "hook":"I’m interested in how Oolka turns a credit recommendation into a clear next step for the user. I’d like to work on the services behind that experience."
+  },
+  "Kello": {
+    "people":[{"name":"Subramanya Jingade","role":"Co-founder & CTO"},{"name":"Mona Gandhi","role":"Co-founder & CEO"}],
+    "about":"https://kello.ai/about","locations":["Bengaluru"],"summary":"Recruiting software and candidate search",
+    "hook":"I’m interested in how Kello helps recruiters compare candidates. I’d love to work on the search experience and the tools that let recruiters give feedback on a shortlist."
+  },
+  "Plutas.ai": {
+    "people":[{"name":"Ankur Indrakush","role":"Co-founder & CPTO"},{"name":"Anupam Shrey","role":"Founder & CEO"}],
+    "email":"hello@plutas.ai","kind":"General company inbox","greeting":"Plutas team","emailSource":"https://plutas.ai/about","about":"https://plutas.ai/about",
+    "summary":"Climate risk and weather-triggered insurance","hook":"I read about your work with insurers and lenders. I’m interested in building integrations that make weather-triggered insurance easier for partners to use."
+  },
+  "Aktoria Robotics": {
+    "people":[{"name":"Jaskaran Singh Walia","role":"Founder"},{"name":"Shreenabh Agrawal","role":"Founder"}],
+    "about":"https://www.ycombinator.com/companies/aktoria-robotics","emailSource":"https://www.ycombinator.com/companies/aktoria-robotics",
+    "email":"founders@aktoria.com","kind":"Founders’ inbox","greeting":"Jaskaran and Shreenabh",
+    "summary":"Remote robot operation and data collection",
+    "hook":"I’m interested in the internal tools your operators use when collecting robotics data. I’d like to help make it easier to spot problems during a session."
+  },
+  "Hesper AI": {
+    "people":[{"name":"Pankaj Dhariwal","role":"Co-founder & CEO"}],
+    "about":"https://gethesperai.com/authors/pankaj-dhariwal/","summary":"Software for managing insurance claims"
+  },
+  "Kailash Labs": {
+    "email":"shubham@kailashlabs.com","greeting":"Shubham","kind":"CEO · public business address","emailSource":"https://www.kailashlabs.com/",
+    "hook":"Your focus on compact video models caught my attention. I’m interested in building tools that let customers compare model outputs on their own footage."
+  },
+  "Decawork": {
+    "email":"founders@decawork.ai","greeting":"Aman and Sarthak","kind":"Founders’ inbox","emailSource":"https://decawork.ai/",
+    "hook":"I’m interested in the parts of Decawork that make an AI approval decision easy to inspect, especially the review screen and the audit trail behind it."
+  },
+  "Frekil": {
+    "email":"founders@frekil.com","greeting":"Nikhil and Shivesh","kind":"Founders’ inbox","emailSource":"https://www.frekil.com/company/about/",
+    "hook":"I’m interested in how Frekil helps researchers review real-world evidence. I’d like to work on the interfaces and APIs that let them trace a result to its source."
+  },
+  "RamAIn": {
+    "email":"founders@ramain.ai","greeting":"Shourya and Vansh","kind":"Founders’ inbox","emailSource":"https://ramain.ai/contact",
+    "hook":"I’m curious about how users supervise an agent working across several applications. I’d like to help build the interface for reviewing progress and recovering from a failed action."
+  },
+  "Lexi": {
+    "email":"founders@getlexi.io","greeting":"Harshit and Kiran","kind":"Founders’ inbox","emailSource":"https://www.ycombinator.com/companies/lexi",
+    "careers":"https://www.getlexi.io/careers",
+    "hook":"I’m interested in the document review experience at Lexi. I’d like to work on making it easier for lawyers to check the source behind an answer."
+  },
+  "Efficient Computation Inc.": {
+    "email":"samrath@ecomp.so","greeting":"Samrath","kind":"Founder · public business address","emailSource":"https://ecomp.so/",
+    "hook":"I’m interested in the tools used to inspect reinforcement learning environments. I’d enjoy building dashboards for comparing runs and diagnosing failures."
+  },
+  "Cardboard": {"hook":"I’m interested in how Cardboard helps creators turn raw footage into an edit. I’d like to work on the web interface and the services that keep a project responsive during processing."},
+  "Result": {"hook":"I like the idea of helping a new founder go from setting up a business to accepting a first payment. I’d be keen to work on that onboarding flow."}
+}
